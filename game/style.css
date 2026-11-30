@@ -1,0 +1,4 @@
+body { margin: 0; background: #141a12; font-family: Georgia, serif; }
+#wrap { max-width: 1280px; margin: 0 auto; }
+canvas { display: block; width: 100%; height: auto; background: #2e4a33; }
+#help { color: #cbb98f; background: #1c241a; padding: 10px 14px; font-size: 14px; text-align: center; }
